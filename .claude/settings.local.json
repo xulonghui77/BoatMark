@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile app.py)",
+      "Bash(python -c \"import streamlit; print\\('streamlit:', streamlit.__version__\\)\")",
+      "Bash(python -c \"import PIL; print\\('Pillow:', PIL.__version__\\)\")",
+      "Bash(python -c \"import numpy; print\\('numpy:', numpy.__version__\\)\")",
+      "Bash(python -c \"import streamlit_drawable_canvas; print\\('streamlit-drawable-canvas: imported OK'\\)\")",
+      "Bash(python -c \"from ultralytics import YOLO; print\\('ultralytics: imported OK'\\)\")",
+      "Bash(python -c \"from streamlit_drawable_canvas import __version__; print\\('drawable-canvas version:', __version__\\)\")",
+      "Bash(python -c \"import streamlit_drawable_canvas; print\\(dir\\(streamlit_drawable_canvas\\)\\)\")",
+      "Bash(conda info *)",
+      "Bash(\"D:/Anaconda/envs/yolov8_train/python.exe\" --version)",
+      "Bash(\"D:/Anaconda/envs/yolov8_train/python.exe\" -c \"import streamlit; print\\('streamlit:', streamlit.__version__\\)\")",
+      "Bash(\"D:/Anaconda/envs/yolov8_train/python.exe\" -c \"import PIL; print\\('Pillow:', PIL.__version__\\)\")",
+      "Bash(\"D:/Anaconda/envs/yolov8_train/python.exe\" -c \"import numpy; print\\('numpy:', numpy.__version__\\)\")",
+      "Bash(\"D:/Anaconda/envs/yolov8_train/python.exe\" -c \"from streamlit_drawable_canvas import st_canvas; print\\('drawable-canvas OK'\\)\")",
+      "Bash(\"D:/Anaconda/envs/yolov8_train/python.exe\" -c \"from ultralytics import YOLO; print\\('ultralytics OK'\\)\")",
+      "Bash(\"D:/Anaconda/envs/yolov8_train/python.exe\" -m pip show streamlit-drawable-canvas)",
+      "Bash(D:/Anaconda/envs/yolov8_train/python.exe *)",
+      "Bash(timeout 8 \"D:/Anaconda/envs/yolov8_train/Scripts/streamlit.exe\" run app.py --server.headless true)",
+      "Bash(curl -s http://localhost:8503)",
+      "Bash(taskkill /F /IM streamlit.exe)",
+      "Bash(\"D:/Anaconda/envs/yolov8_train/python.exe\" -m py_compile app.py)",
+      "Bash(\"D:/Anaconda/envs/yolov8_train/python.exe\" -m py_compile label_utils.py)",
+      "Bash(\"D:/Anaconda/envs/yolov8_train/python.exe\" -m py_compile auto_annotate.py)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('auto_annotate.py', doraise=True\\); print\\('auto_annotate.py OK'\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('label_utils.py', doraise=True\\); print\\('label_utils.py OK'\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('app.py', doraise=True\\); print\\('app.py OK'\\)\")",
+      "Bash(find . -type d -name \"__pycache__\" -not -path \"./streamlit/*\")",
+      "Bash(find . -name \"*.pyc\" -not -path \"./streamlit/*\")",
+      "Bash(python -c ' *)",
+      "Bash(rm -rf __pycache__)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('app.py', doraise=True\\); print\\('OK'\\)\")",
+      "Bash(python -c \"import streamlit; print\\(streamlit.__version__\\)\")",
+      "WebSearch",
+      "Bash(python -c \"import streamlit_drawable_canvas; print\\('drawable-canvas:', streamlit_drawable_canvas.__version__\\)\")",
+      "Bash(pip show *)",
+      "Bash(python -c \"import sys; print\\('python:', sys.version\\)\")",
+      "Bash(conda run *)"
+    ]
+  }
+}
